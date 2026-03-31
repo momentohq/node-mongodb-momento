@@ -1,6 +1,6 @@
 # Momento MongoDB Read-Through Cache Demo
 
-This TypeScript application runs in Lambda and uses Momento's serverless cache
+this TypeScript application runs in Lambda and uses Momento's serverless cache
 as a read-through cache for MongoDB. To deploy the application yourself you'll
 need a running MongoDB serverless/cluster instance, a Momento account, and an
 AWS account to deploy the app. Then copy `.env.template` to `.env` and fill in
